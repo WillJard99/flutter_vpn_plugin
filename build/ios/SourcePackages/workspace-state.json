@@ -1,0 +1,41 @@
+{
+  "object" : {
+    "artifacts" : [
+
+    ],
+    "dependencies" : [
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "flutter_singbox_vpn",
+          "kind" : "fileSystem",
+          "location" : "/Users/haxon/Desktop/work/test/packages/flutter_singbox_vpn/example/ios/Flutter/ephemeral/Packages/.packages/flutter_singbox_vpn",
+          "name" : "vpn_plugin"
+        },
+        "state" : {
+          "name" : "fileSystem",
+          "path" : "/Users/haxon/Desktop/work/test/packages/flutter_singbox_vpn/example/ios/Flutter/ephemeral/Packages/.packages/flutter_singbox_vpn"
+        },
+        "subpath" : "flutter_singbox_vpn"
+      },
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "integration_test",
+          "kind" : "fileSystem",
+          "location" : "/Users/haxon/Desktop/work/test/packages/flutter_singbox_vpn/example/ios/Flutter/ephemeral/Packages/.packages/integration_test",
+          "name" : "integration_test"
+        },
+        "state" : {
+          "name" : "fileSystem",
+          "path" : "/Users/haxon/Desktop/work/test/packages/flutter_singbox_vpn/example/ios/Flutter/ephemeral/Packages/.packages/integration_test"
+        },
+        "subpath" : "integration_test"
+      }
+    ],
+    "prebuilts" : [
+
+    ]
+  },
+  "version" : 7
+}
